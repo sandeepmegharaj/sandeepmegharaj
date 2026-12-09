@@ -1,6 +1,6 @@
 # Sandeep Megharaj
 A stubborn problem-solver in pursuit of building intelligent systems and scalable data platforms.<br>
-Data Engineer & AI / Agentic Developer based in Hyderabad, India.<br>
+Data and AI / Agentic Developer based in Hyderabad, India.<br>
 Whatever it is, wherever I end up at — blending legacy data engineering with AI efficiency!
 
 <p align="left">
