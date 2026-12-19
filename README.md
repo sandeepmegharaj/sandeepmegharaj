@@ -1,6 +1,7 @@
 # Sandeep Megharaj
 A stubborn problem-solver in pursuit of building intelligent systems and scalable data platforms.<br>
-Data and AI / Agentic Developer based in Hyderabad, India.<br>
+Evolving Naive RAG -> Modern RAG Systems(Enterprise level). <br>
+AI / Agentic Developer based in Hyderabad, India.<br>
 Whatever it is, wherever I end up at — blending legacy data engineering with AI efficiency!
 
 <p align="left">
